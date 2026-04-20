@@ -35,6 +35,8 @@ img_selectors = [
     'img[src*="scribdassets"]',
     'img'
 ]
+# 여기에서 페이지 범위를 설정합니다.
+# 각 튜플은 포함 범위이며, 시작과 끝을 반대로 입력해도 자동으로 정리됩니다.
 page_ranges = [(1, 81), (144, 117), (366, 375)]
 page_numbers = []
 for start, end in page_ranges:
